@@ -1,0 +1,7 @@
+name: web-mimo
+version: 1.0.0
+description: "MiMo Web Search — search the web via Xiaomi MiMo's native web_search tool on the Chat Completions API (mimo-v2.5-pro). Requires MIMO_API_KEY (https://mimo.mi.com)."
+author: Adam Suchi Hafizullah (user plugin, adapted from web-deepseek)
+kind: backend
+provides_web_providers:
+  - mimo
