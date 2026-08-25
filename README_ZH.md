@@ -1,5 +1,12 @@
 # Hermes MiMo 网页搜索插件
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![npm version](https://img.shields.io/npm/v/hermes-mimo-websearch.svg)](https://www.npmjs.com/package/hermes-mimo-websearch)
+[![GitHub stars](https://img.shields.io/github/stars/ashafizullah/hermes-mimo-websearch.svg)](https://github.com/ashafizullah/hermes-mimo-websearch/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/ashafizullah/hermes-mimo-websearch.svg)](https://github.com/ashafizullah/hermes-mimo-websearch/issues)
+
+> 🇬🇧 [English](README.md) | 🇮🇩 [Bahasa Indonesia](README_ID.md)
+
 一个使用小米 MiMo 原生服务器端网页搜索 API 的 Hermes Agent 插件。
 
 ## 功能特点
@@ -26,7 +33,13 @@ MiMo 网页搜索按调用次数计费（与 token 定价分开）：
 
 ## 安装
 
-### 方式一：手动安装
+### 方式一：npm（推荐）
+
+```bash
+npm install -g hermes-mimo-websearch
+```
+
+### 方式二：手动安装
 
 ```bash
 # 克隆此仓库
@@ -36,7 +49,7 @@ git clone https://github.com/ashafizullah/hermes-mimo-websearch.git
 cp -r hermes-mimo-websearch ~/.hermes/plugins/web/mimo
 ```
 
-### 方式二：直接下载
+### 方式三：直接下载
 
 ```bash
 # 创建插件目录
@@ -134,7 +147,7 @@ hermes gateway restart
 
 ## 许可证
 
-MIT
+[MIT](LICENSE)
 
 ## 致谢
 

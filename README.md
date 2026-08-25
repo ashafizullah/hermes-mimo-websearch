@@ -1,5 +1,12 @@
 # Hermes MiMo Web Search Plugin
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![npm version](https://img.shields.io/npm/v/hermes-mimo-websearch.svg)](https://www.npmjs.com/package/hermes-mimo-websearch)
+[![GitHub stars](https://img.shields.io/github/stars/ashafizullah/hermes-mimo-websearch.svg)](https://github.com/ashafizullah/hermes-mimo-websearch/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/ashafizullah/hermes-mimo-websearch.svg)](https://github.com/ashafizullah/hermes-mimo-websearch/issues)
+
+> 🇮🇩 [Bahasa Indonesia](README_ID.md) | 🇨🇳 [中文](README_ZH.md)
+
 A Hermes Agent plugin that uses Xiaomi MiMo's native server-side web search API.
 
 ## Features
@@ -26,7 +33,13 @@ MiMo Web Search is billed per call (separate from token pricing):
 
 ## Installation
 
-### Option 1: Manual Install
+### Option 1: npm (Recommended)
+
+```bash
+npm install -g hermes-mimo-websearch
+```
+
+### Option 2: Manual Install
 
 ```bash
 # Clone this repo
@@ -36,7 +49,7 @@ git clone https://github.com/ashafizullah/hermes-mimo-websearch.git
 cp -r hermes-mimo-websearch ~/.hermes/plugins/web/mimo
 ```
 
-### Option 2: Direct Copy
+### Option 3: Direct Download
 
 ```bash
 # Create plugin directory
@@ -134,7 +147,7 @@ The plugin auto-detects:
 
 ## License
 
-MIT
+[MIT](LICENSE)
 
 ## Credits
 

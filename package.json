@@ -1,0 +1,31 @@
+{
+  "name": "hermes-mimo-websearch",
+  "version": "1.0.0",
+  "description": "Hermes Agent plugin for Xiaomi MiMo native web search API",
+  "main": "provider.py",
+  "scripts": {
+    "postinstall": "echo 'Copy plugin files to ~/.hermes/plugins/web/mimo/'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashafizullah/hermes-mimo-websearch.git"
+  },
+  "keywords": [
+    "hermes",
+    "hermes-agent",
+    "xiaomi",
+    "mimo",
+    "web-search",
+    "search",
+    "plugin",
+    "ai",
+    "llm",
+    "agent"
+  ],
+  "author": "Adam Suchi Hafizullah",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ashafizullah/hermes-mimo-websearch/issues"
+  },
+  "homepage": "https://github.com/ashafizullah/hermes-mimo-websearch#readme"
+}

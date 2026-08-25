@@ -1,5 +1,12 @@
 # Plugin Web Search MiMo untuk Hermes
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![npm version](https://img.shields.io/npm/v/hermes-mimo-websearch.svg)](https://www.npmjs.com/package/hermes-mimo-websearch)
+[![GitHub stars](https://img.shields.io/github/stars/ashafizullah/hermes-mimo-websearch.svg)](https://github.com/ashafizullah/hermes-mimo-websearch/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/ashafizullah/hermes-mimo-websearch.svg)](https://github.com/ashafizullah/hermes-mimo-websearch/issues)
+
+> 🇬🇧 [English](README.md) | 🇨🇳 [中文](README_ZH.md)
+
 Plugin Hermes Agent yang menggunakan API web search native dari Xiaomi MiMo.
 
 ## Fitur
@@ -26,7 +33,13 @@ Web Search MiMo dibayar per panggilan (terpisah dari harga token):
 
 ## Instalasi
 
-### Opsi 1: Manual
+### Opsi 1: npm (Direkomendasikan)
+
+```bash
+npm install -g hermes-mimo-websearch
+```
+
+### Opsi 2: Manual
 
 ```bash
 # Clone repo ini
@@ -36,7 +49,7 @@ git clone https://github.com/ashafizullah/hermes-mimo-websearch.git
 cp -r hermes-mimo-websearch ~/.hermes/plugins/web/mimo
 ```
 
-### Opsi 2: Langsung Download
+### Opsi 3: Langsung Download
 
 ```bash
 # Buat direktori plugin
@@ -104,9 +117,9 @@ web_search(query="berita terbaru Indonesia", limit=5)
 3. MiMo melakukan pencarian server-side dan mengembalikan hasil sebagai annotations
 4. Plugin mem-parsing annotations dan mengembalikan hasil terstruktur
 
-## Kembali ke Deepseek
+## Kembali ke Deepsearch
 
-Untuk kembali ke web search Deepseek:
+Untuk kembali ke web search Deepsearch:
 
 ```bash
 hermes config set web.search_backend deepseek
@@ -134,7 +147,7 @@ Plugin auto-detect:
 
 ## Lisensi
 
-MIT
+[MIT](LICENSE)
 
 ## Kredit
 
