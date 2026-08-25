@@ -117,12 +117,31 @@ web_search(query="最新新闻", limit=5)
 3. MiMo 执行服务器端搜索并以 annotations 形式返回结果
 4. 插件解析 annotations 并返回结构化结果
 
-## 切换回 Deepsearch
+## 切换网页搜索后端
 
-要切换回 Deepsearch 网页搜索：
+你可以在 MiMo 和 DeepSeek 网页搜索后端之间轻松切换。
+
+### 切换到此插件（MiMo）
+
+```bash
+hermes config set web.search_backend mimo
+hermes gateway restart
+```
+
+### 切换到 DeepSeek 网页搜索
 
 ```bash
 hermes config set web.search_backend deepseek
+hermes gateway restart
+```
+
+### 如果更改了插件代码
+
+重启前清除插件缓存：
+
+```bash
+rm -rf ~/.hermes/plugins/web/mimo/__pycache__
+rm -rf ~/.hermes/plugins/web/deepseek/__pycache__
 hermes gateway restart
 ```
 

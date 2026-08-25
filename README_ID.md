@@ -117,12 +117,31 @@ web_search(query="berita terbaru Indonesia", limit=5)
 3. MiMo melakukan pencarian server-side dan mengembalikan hasil sebagai annotations
 4. Plugin mem-parsing annotations dan mengembalikan hasil terstruktur
 
-## Kembali ke Deepsearch
+## Ganti-Ganti Backend Web Search
 
-Untuk kembali ke web search Deepsearch:
+Kamu bisa ganti-ganti antara MiMo dan DeepSeek sebagai backend web search.
+
+### Switch ke Plugin Ini (MiMo)
+
+```bash
+hermes config set web.search_backend mimo
+hermes gateway restart
+```
+
+### Switch ke DeepSeek Web Search
 
 ```bash
 hermes config set web.search_backend deepseek
+hermes gateway restart
+```
+
+### Kalau Baru Saja Ubah Code Plugin
+
+Hapus cache plugin sebelum restart:
+
+```bash
+rm -rf ~/.hermes/plugins/web/mimo/__pycache__
+rm -rf ~/.hermes/plugins/web/deepseek/__pycache__
 hermes gateway restart
 ```
 
